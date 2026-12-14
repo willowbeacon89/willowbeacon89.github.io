@@ -1,0 +1,929 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>爱豆传媒视频_爱豆传媒视频官方站_爱豆传媒视频高清内容</title>
+<meta name="description" content="爱豆传媒视频官方品牌站，汇聚原创短视频、偶像创作者访谈与高清影像作品，提供正版高清观看体验与创作者扶持计划，带你了解爱豆传媒视频的内容生态与品质标准。">
+<meta name="keywords" content="爱豆传媒视频,爱豆传媒视频官方站,爱豆传媒视频高清内容,短视频,创作者,高清影像">
+<meta name="theme-color" content="#1b2a4a">
+<link rel="canonical" href="https://www.idolmedia-video.example.com/">
+<style>
+:root{
+  --brand:#1b2a4a;
+  --brand-2:#2f4a7d;
+  --accent:#e8a13a;
+  --accent-soft:#fdf3e2;
+  --ink:#18202e;
+  --ink-2:#4b566b;
+  --line:#e3e7ef;
+  --bg:#f6f8fc;
+  --card:#ffffff;
+  --ok:#2f7d5d;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(27,42,74,.09);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.6vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{margin:0 0 .5em;line-height:1.3;letter-spacing:.5px}
+h1{font-size:clamp(1.7rem,4vw,2.7rem)}
+h2{font-size:clamp(1.35rem,2.8vw,1.95rem)}
+h3{font-size:clamp(1.05rem,2vw,1.25rem)}
+p{margin:0 0 1em;color:var(--ink-2)}
+.wrap{width:min(100% - 2.4rem,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:1rem;top:1rem;background:var(--accent);color:#1b2a4a;padding:.6rem 1rem;border-radius:8px;z-index:99}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:clamp(1rem,2.2vw,1.18rem);
+  color:var(--brand);letter-spacing:.5px;
+}
+.logo .dot{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2) 55%,var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:.85rem;font-weight:800;
+}
+.nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0}
+.nav ul a{
+  display:inline-block;padding:.42rem .7rem;border-radius:9px;
+  font-size:.92rem;color:var(--ink-2);transition:.2s;
+}
+.nav ul a:hover,.nav ul a:focus-visible{background:var(--accent-soft);color:var(--brand);outline:none}
+.nav ul a:focus-visible{box-shadow:0 0 0 3px rgba(232,161,58,.45)}
+.nav-tools{display:flex;align-items:center;gap:.5rem}
+.search{
+  display:flex;align-items:center;background:#eef1f7;border-radius:10px;
+  padding:.3rem .3rem .3rem .7rem;border:1px solid transparent;transition:.2s;
+}
+.search:focus-within{border-color:var(--accent);background:#fff}
+.search input{
+  border:0;background:transparent;outline:none;width:clamp(7rem,16vw,12rem);
+  font-size:.9rem;color:var(--ink);font-family:inherit;
+}
+.search button{
+  border:0;cursor:pointer;background:var(--brand);color:#fff;
+  border-radius:8px;padding:.32rem .62rem;font-size:.82rem;font-family:inherit;
+}
+.search button:hover{background:var(--brand-2)}
+.burger{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  width:42px;height:40px;cursor:pointer;font-size:1.1rem;color:var(--brand);
+}
+.burger:focus-visible{outline:3px solid rgba(232,161,58,.55)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 88% -10%,rgba(232,161,58,.28),transparent 65%),
+    linear-gradient(160deg,#15223c 0%,#1b2a4a 42%,#2f4a7d 100%);
+  color:#eef2fa;padding:clamp(2.6rem,7vw,5rem) 0 clamp(2.2rem,5vw,3.6rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% 55%;
+  height:70%;background:radial-gradient(circle,rgba(47,74,125,.6),transparent 70%);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;position:relative;z-index:1}
+.hero h1{color:#fff}
+.hero h1 span{color:var(--accent)}
+.hero p{color:#c6d2e9;max-width:46ch}
+.tagline{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:rgba(232,161,58,.16);border:1px solid rgba(232,161,58,.42);
+  color:#ffd28c;font-size:.8rem;letter-spacing:.12em;
+  padding:.28rem .78rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  border-radius:11px;padding:.68rem 1.25rem;font-size:.94rem;font-weight:600;
+  cursor:pointer;border:1px solid transparent;transition:.2s;font-family:inherit;
+}
+.btn-primary{background:var(--accent);color:#20263a}
+.btn-primary:hover{background:#f2b354;transform:translateY(-2px)}
+.btn-ghost{background:transparent;color:#e7edf9;border-color:rgba(231,237,249,.42)}
+.btn-ghost:hover{background:rgba(255,255,255,.1);border-color:#fff}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.4rem;margin-top:2rem;padding-top:1.4rem;border-top:1px solid rgba(255,255,255,.16)}
+.hero-stats div strong{display:block;font-size:1.35rem;color:#fff}
+.hero-stats div span{font-size:.8rem;color:#a9b8d4;letter-spacing:.05em}
+.hero-card{
+  background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);
+  border-radius:20px;padding:.8rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:14px;aspect-ratio:16/10;object-fit:cover;width:100%}
+.hero-card figcaption{padding:.7rem .5rem .2rem;font-size:.84rem;color:#bfcde6}
+
+/* sections */
+section{padding:clamp(2.6rem,6vw,4.4rem) 0}
+.sec-head{max-width:62ch;margin-bottom:1.8rem}
+.sec-head h2{position:relative;padding-left:.85rem}
+.sec-head h2::before{
+  content:"";position:absolute;left:0;top:.18em;bottom:.18em;width:5px;border-radius:4px;
+  background:linear-gradient(var(--accent),var(--brand-2));
+}
+.eyebrow{font-size:.78rem;letter-spacing:.2em;color:var(--brand-2);font-weight:700;margin-bottom:.35rem}
+.alt-bg{background:#fff;border-block:1px solid var(--line)}
+
+/* feature cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#cfd9ec}
+.card h3{color:var(--brand);display:flex;align-items:center;gap:.5rem}
+.card h3 .num{
+  font-size:.7rem;color:#7a5a12;background:var(--accent-soft);
+  border-radius:6px;padding:.12rem .4rem;font-weight:700;
+}
+.card p{font-size:.93rem;margin-bottom:0}
+
+/* showcase */
+.show-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.show{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:.25s;
+}
+.show:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.show figure{margin:0;position:relative;overflow:hidden}
+.show img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s}
+.show:hover img{transform:scale(1.05)}
+.show .badge{
+  position:absolute;left:.6rem;top:.6rem;background:rgba(27,42,74,.85);
+  color:#ffd28c;font-size:.72rem;padding:.16rem .55rem;border-radius:999px;letter-spacing:.06em;
+}
+.show .body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.show .body h3{font-size:1.02rem;margin:0;color:var(--ink)}
+.show .body p{font-size:.87rem;margin:0;color:var(--ink-2)}
+.meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line)}
+.meta small{font-size:.76rem;color:#7d8798}
+.like{
+  display:inline-flex;align-items:center;gap:.3rem;border:1px solid var(--line);
+  background:#fff;border-radius:999px;padding:.2rem .6rem;font-size:.78rem;
+  color:var(--ink-2);cursor:pointer;font-family:inherit;transition:.2s;
+}
+.like:hover{border-color:var(--accent);color:#8a5f11}
+.like[aria-pressed="true"]{background:var(--accent-soft);border-color:var(--accent);color:#8a5f11;font-weight:700}
+.like:focus-visible{outline:3px solid rgba(232,161,58,.5)}
+
+/* filter */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.38rem .95rem;font-size:.86rem;cursor:pointer;
+  font-family:inherit;transition:.2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip:focus-visible{outline:3px solid rgba(232,161,58,.5)}
+.no-result{display:none;padding:2rem;text-align:center;color:var(--ink-2);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+.no-result.on{display:block}
+
+/* story / timeline */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.split figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.split img{width:100%;object-fit:cover;aspect-ratio:4/3}
+.timeline{list-style:none;margin:0;padding:0;position:relative}
+.timeline::before{content:"";position:absolute;left:9px;top:6px;bottom:6px;width:2px;background:var(--line)}
+.timeline li{position:relative;padding:0 0 1.25rem 2.2rem}
+.timeline li::before{
+  content:"";position:absolute;left:3px;top:.55rem;width:14px;height:14px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand-2);
+}
+.timeline li:nth-child(2)::before{border-color:var(--accent)}
+.timeline h3{font-size:1rem;margin-bottom:.15rem;color:var(--brand)}
+.timeline p{font-size:.9rem;margin:0}
+
+/* quote block */
+.quote{
+  background:linear-gradient(135deg,#1b2a4a,#2f4a7d);color:#e9eefb;
+  border-radius:20px;padding:clamp(1.6rem,4vw,2.8rem);position:relative;overflow:hidden;
+}
+.quote::before{
+  content:"“";position:absolute;right:1rem;top:-1.6rem;font-size:9rem;
+  color:rgba(232,161,58,.22);font-family:Georgia,serif;line-height:1;
+}
+.quote p{color:#d7e0f3;position:relative;z-index:1;max-width:60ch;font-size:1.02rem}
+.quote strong{color:#ffd28c}
+
+/* FAQ */
+.faq{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:#fff}
+.faq details{border-bottom:1px solid var(--line)}
+.faq details:last-child{border-bottom:0}
+.faq summary{
+  cursor:pointer;padding:1rem 1.2rem;font-weight:600;color:var(--brand);
+  list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  transition:.2s;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:1.25rem;color:var(--accent);line-height:1}
+.faq summary:hover{background:var(--accent-soft)}
+.faq summary:focus-visible{outline:3px solid rgba(232,161,58,.5);outline-offset:-3px}
+.faq details[open] summary::after{content:"–"}
+.faq .ans{padding:0 1.2rem 1.1rem;font-size:.93rem;color:var(--ink-2)}
+
+/* newsletter / cta */
+.cta{
+  background:#fff;border:1px solid var(--line);border-radius:20px;
+  padding:clamp(1.5rem,4vw,2.6rem);display:grid;grid-template-columns:1.1fr .9fr;
+  gap:1.6rem;align-items:center;
+}
+.form-row{display:flex;gap:.55rem;flex-wrap:wrap}
+.form-row input{
+  flex:1 1 12rem;min-width:0;padding:.68rem .9rem;border:1px solid var(--line);
+  border-radius:10px;font-family:inherit;font-size:.93rem;color:var(--ink);background:#f9fbfe;
+}
+.form-row input:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(47,74,125,.16)}
+.form-msg{font-size:.84rem;margin-top:.6rem;min-height:1.2em;color:var(--ok)}
+
+/* footer */
+footer.site{background:#131d31;color:#9fb0cd;padding:clamp(2rem,5vw,3rem) 0 1.4rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+footer.site h3{color:#e7edf9;font-size:.95rem;letter-spacing:.06em;margin-bottom:.7rem}
+footer.site a{color:#9fb0cd;font-size:.9rem;display:block;padding:.16rem 0;transition:.2s}
+footer.site a:hover{color:var(--accent)}
+.foot-brand p{font-size:.88rem;color:#8ea0bd;max-width:34ch}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.8rem;color:#7d8fab;
+}
+.link-btns{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.6rem}
+.link-btns button{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);
+  color:#cbd7ec;border-radius:8px;padding:.3rem .7rem;font-size:.8rem;cursor:pointer;
+  font-family:inherit;transition:.2s;
+}
+.link-btns button:hover{background:rgba(232,161,58,.22);color:#ffd28c}
+.link-btns button.done{background:var(--ok);border-color:var(--ok);color:#fff}
+
+/* back to top */
+#toTop{
+  position:fixed;right:1rem;bottom:1rem;width:44px;height:44px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.05rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;z-index:70;
+}
+#toTop.on{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--accent);color:#1b2a4a}
+#toTop:focus-visible{outline:3px solid rgba(232,161,58,.6)}
+
+/* toast */
+#toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:#1b2a4a;color:#fff;padding:.6rem 1.1rem;border-radius:10px;
+  font-size:.86rem;opacity:0;pointer-events:none;transition:.3s;z-index:90;
+  box-shadow:0 10px 30px rgba(0,0,0,.22);
+}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+
+/* modal */
+#modal{
+  position:fixed;inset:0;background:rgba(15,23,38,.62);display:none;
+  place-items:center;padding:1.2rem;z-index:95;
+}
+#modal.on{display:grid}
+.modal-box{
+  background:#fff;border-radius:18px;max-width:460px;width:100%;
+  padding:1.6rem;box-shadow:0 24px 60px rgba(0,0,0,.3);
+}
+.modal-box h3{color:var(--brand)}
+.modal-box p{font-size:.92rem}
+.modal-box .btn{align-self:flex-start}
+
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .show-grid{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr}
+  .hero-card{max-width:520px}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav ul{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;background:#fff;border-bottom:1px solid var(--line);
+    padding:.6rem .9rem 1rem;gap:.15rem;box-shadow:var(--shadow);
+  }
+  .nav ul.open{display:flex}
+  .nav ul a{display:block;padding:.6rem .5rem}
+  .burger{display:inline-block}
+  .search input{width:7.5rem}
+  .grid-3,.show-grid,.split,.cta{grid-template-columns:1fr}
+  .hero-stats{gap:1rem}
+  .foot-grid{grid-template-columns:1fr}
+  body{line-height:1.7}
+}
+@media (max-width:480px){
+  .search{display:none}
+  .card{padding:1.1rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="爱豆传媒视频首页">
+      <span class="dot" aria-hidden="true">爱豆</span>
+      爱豆传媒视频
+    </a>
+    <nav aria-label="主导航">
+      <ul id="navList">
+        <li><a href="#intro">品牌介绍</a></li>
+        <li><a href="#works">精选作品</a></li>
+        <li><a href="#makers">创作者</a></li>
+        <li><a href="#quality">画质标准</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <form class="search" role="search" id="searchForm" onsubmit="return false;">
+        <label for="q" class="skip">搜索站内内容</label>
+        <input id="q" type="search" placeholder="搜索作品或话题" autocomplete="off">
+        <button type="submit" id="searchBtn">搜索</button>
+      </form>
+      <button class="burger" id="burger" aria-expanded="false" aria-controls="navList" aria-label="展开导航菜单">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="tagline">爱豆传媒视频 · 官方品牌站</span>
+        <h1>爱豆传媒视频，让每一段短片<span>被认真对待</span></h1>
+        <p>爱豆传媒视频专注原创短视频与高清影像内容的制作与出品，围绕偶像创作者、影像表达与观看体验构建内容生态。我们坚持正版、清晰、有温度的叙事方式，把镜头交给真正愿意表达的人。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">浏览精选作品</a>
+          <a class="btn btn-ghost" href="#join">成为创作者</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>1280+</strong><span>原创短片作品</span></div>
+          <div><strong>216 位</strong><span>签约创作者</span></div>
+          <div><strong>4K</strong><span>高清基准画质</span></div>
+          <div><strong>9 年</strong><span>影像制作经验</span></div>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1492619375914-88005aa9e8fb?auto=format&fit=crop&w=900&q=80" alt="爱豆传媒视频团队在拍摄现场使用专业摄影机取景" loading="eager" width="900" height="600">
+        <figcaption>爱豆传媒视频拍摄现场：从分镜到调色，一条短片的完整旅程。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="intro">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">关于品牌</div>
+        <h2>爱豆传媒视频正在做的事</h2>
+        <p>爱豆传媒视频并不是一个只堆放视频的仓库。我们把它当作一个持续更新的影像栏目：有稳定选题、有制作标准、有创作者署名，也有观众可以参与的讨论空间。每一条上线内容，都要经过选题评审、拍摄执行、后期调色与三次内容校对。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <h3><span class="num">01</span>原创选题</h3>
+          <p>爱豆传媒视频的内容团队每月从上百条选题中筛出二十余条，围绕成长、城市、手艺、音乐与日常瞬间展开，避免同质化堆叠，让短片拥有明确的叙事目标。</p>
+        </article>
+        <article class="card">
+          <h3><span class="num">02</span>稳定画质</h3>
+          <p>全部作品以 4K 为制作基准，重要栏目提供 HDR 版本。爱豆传媒视频对码率、色彩与声音响度设定统一规范，保证在不同设备上都有稳定的观感。</p>
+        </article>
+        <article class="card">
+          <h3><span class="num">03</span>创作者署名</h3>
+          <p>导演、摄影、剪辑、配乐均在片尾与页面中完整署名。爱豆传媒视频相信，作品的价值来自具体的人，而不是模糊的账号。</p>
+        </article>
+        <article class="card">
+          <h3><span class="num">04</span>观看体验</h3>
+          <p>页面端支持按栏目、时长与话题筛选，加载过程优先保证首帧速度。爱豆传媒视频不做打断式插播，让观看尽量保持连贯。</p>
+        </article>
+        <article class="card">
+          <h3><span class="num">05</span>版权与合规</h3>
+          <p>所有上线内容完成素材授权核验与肖像授权留存。爱豆传媒视频设有版权响应通道，对异议内容在核验后及时处理。</p>
+        </article>
+        <article class="card">
+          <h3><span class="num">06</span>长期陪伴</h3>
+          <p>签约创作者可获得年度拍摄基金、设备借用与后期支持。爱豆传媒视频更看重持续产出能力，而不是一次性的爆款。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt-bg" id="works">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">精选作品</div>
+        <h2>近期值得一看的爱豆传媒视频作品</h2>
+        <p>以下栏目由爱豆传媒视频内容中心推荐，涵盖人物纪录、城市观察与音乐短片三个方向。可点击标签筛选，也可以为喜欢的作品点赞。</p>
+      </div>
+      <div class="filters" role="group" aria-label="作品标签筛选">
+        <button class="chip" data-cat="全部" aria-pressed="true">全部</button>
+        <button class="chip" data-cat="人物纪录" aria-pressed="false">人物纪录</button>
+        <button class="chip" data-cat="城市观察" aria-pressed="false">城市观察</button>
+        <button class="chip" data-cat="音乐短片" aria-pressed="false">音乐短片</button>
+      </div>
+      <div class="show-grid" id="showGrid">
+        <article class="show" data-cat="人物纪录">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=800&q=80" alt="爱豆传媒视频人物纪录栏目在影院座椅间拍摄访谈镜头" loading="lazy" width="800" height="500">
+            <span class="badge">人物纪录</span>
+          </figure>
+          <div class="body">
+            <h3>《灯亮之前》· 舞台幕后的一天</h3>
+            <p>跟拍一位青年舞者从清晨热身到深夜谢幕的完整轨迹，爱豆传媒视频用克制镜头记录那些不被看见的准备时刻。</p>
+            <div class="meta">
+              <small>时长 18:26 · 4K</small>
+              <button class="like" aria-pressed="false" data-count="1264">♡ <span>1264</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="show" data-cat="城市观察">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=800&q=80" alt="爱豆传媒视频城市观察栏目航拍清晨的高楼与街道" loading="lazy" width="800" height="500">
+            <span class="badge">城市观察</span>
+          </figure>
+          <div class="body">
+            <h3>《六点的城市》· 早班车上的陌生人</h3>
+            <p>爱豆传媒视频把镜头放在清晨六点的公交线上，用四十分钟的素材剪出一座城市苏醒时的呼吸节奏。</p>
+            <div class="meta">
+              <small>时长 12:08 · HDR</small>
+              <button class="like" aria-pressed="false" data-count="982">♡ <span>982</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="show" data-cat="音乐短片">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=800&q=80" alt="爱豆传媒视频音乐短片栏目在录音棚拍摄歌手录制现场" loading="lazy" width="800" height="500">
+            <span class="badge">音乐短片</span>
+          </figure>
+          <div class="body">
+            <h3>《回声练习》· 一首歌的三种编曲</h3>
+            <p>同一段旋律在钢琴、弦乐与电子编制之间来回切换，爱豆传媒视频记录创作者如何在取舍中找到最终版本。</p>
+            <div class="meta">
+              <small>时长 09:42 · 4K</small>
+              <button class="like" aria-pressed="false" data-count="1507">♡ <span>1507</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="show" data-cat="人物纪录">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1503095396549-807759245b35?auto=format&fit=crop&w=800&q=80" alt="爱豆传媒视频人物纪录栏目拍摄手艺人工作台细节" loading="lazy" width="800" height="500">
+            <span class="badge">人物纪录</span>
+          </figure>
+          <div class="body">
+            <h3>《慢工》· 一间老工作室的第三代</h3>
+            <p>三代人守住同一张工作台，爱豆传媒视频用近距离特写呈现手工细节，也呈现传承里那些说不清的犹豫。</p>
+            <div class="meta">
+              <small>时长 21:15 · 4K</small>
+              <button class="like" aria-pressed="false" data-count="843">♡ <span>843</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="show" data-cat="城市观察">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=800&q=80" alt="爱豆传媒视频城市观察栏目拍摄傍晚街道车流与行人" loading="lazy" width="800" height="500">
+            <span class="badge">城市观察</span>
+          </figure>
+          <div class="body">
+            <h3>《过街天桥》· 一个路口的七个故事</h3>
+            <p>爱豆传媒视频在同一座天桥上守了七天，把偶遇的片段拼成一份关于通勤、等待与告别的城市切片。</p>
+            <div class="meta">
+              <small>时长 15:33 · 4K</small>
+              <button class="like" aria-pressed="false" data-count="1176">♡ <span>1176</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="show" data-cat="音乐短片">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=800&q=80" alt="爱豆传媒视频音乐短片栏目拍摄现场乐手演奏特写" loading="lazy" width="800" height="500">
+            <span class="badge">音乐短片</span>
+          </figure>
+          <div class="body">
+            <h3>《未完成的现场》· 排练室的晚上</h3>
+            <p>爱豆传媒视频跟拍一支独立乐队赛前最后一次排练，把走音、重来与突然合拍的瞬间一并保留在成片里。</p>
+            <div class="meta">
+              <small>时长 11:20 · 4K</small>
+              <button class="like" aria-pressed="false" data-count="1329">♡ <span>1329</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">暂未找到匹配的作品，换一个标签试试。</p>
+    </div>
+  </section>
+
+  <section id="makers">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">创作者生态</div>
+        <h2>爱豆传媒视频背后的创作者们</h2>
+        <p>爱豆传媒视频与创作者之间不是简单的上传关系。每一位签约作者都有固定的内容方向、季度目标与后期支持对接人，作品上线后还会一起复盘数据与表达效果。</p>
+      </div>
+      <div class="split">
+        <div>
+          <ul class="timeline">
+            <li>
+              <h3>林知远 · 人物纪录方向</h3>
+              <p>擅长长时间跟拍与自然光处理，代表栏目《灯亮之前》。在爱豆传媒视频完成从摄影助理到导演的转变。</p>
+            </li>
+            <li>
+              <h3>苏晚 · 城市观察方向</h3>
+              <p>关注城市空间与人的关系，偏好固定机位与长镜头。加入爱豆传媒视频后完成了三季城市系列短片。</p>
+            </li>
+            <li>
+              <h3>陈砚 · 音乐短片方向</h3>
+              <p>录音师出身，强调现场收音与编曲层次。在爱豆传媒视频主导了「一首歌的三种编曲」系列企划。</p>
+            </li>
+            <li>
+              <h3>顾闻 · 剪辑与调色</h3>
+              <p>负责统一爱豆传媒视频的调色规范与响度标准，让不同团队的作品在观感上保持稳定一致。</p>
+            </li>
+          </ul>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=900&q=80" alt="爱豆传媒视频创作者在会议室讨论分镜脚本" loading="lazy" width="900" height="675">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt-bg" id="quality">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">画质与标准</div>
+        <h2>爱豆传媒视频如何保证观感</h2>
+        <p>一条短片从素材到成片，要经过拍摄规范、剪辑节奏、调色与混音四道关口。爱豆传媒视频把每个环节的常见问题整理成内部手册，新加入的创作者可以按图索骥。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <h3>拍摄规范</h3>
+          <p>统一帧率与快门关系，室外优先自然光，室内补光保持色温一致。爱豆传媒视频要求关键镜头至少保一条备选，减少后期无法补救的风险。</p>
+        </article>
+        <article class="card">
+          <h3>剪辑节奏</h3>
+          <p>叙事类短片平均镜头长度不低于四秒，音乐类可按节拍收紧。爱豆传媒视频鼓励留白，避免为了信息密度而牺牲呼吸感。</p>
+        </article>
+        <article class="card">
+          <h3>调色统一</h3>
+          <p>以中性还原为底，再做风格化处理。爱豆传媒视频保留原始素材备份，便于后续不同平台版本重新输出。</p>
+        </article>
+        <article class="card">
+          <h3>声音处理</h3>
+          <p>对白清晰度优先，环境声作为情绪铺底。爱豆传媒视频统一将成片响度控制在平台推荐区间，避免观众频繁调整音量。</p>
+        </article>
+        <article class="card">
+          <h3>字幕与信息</h3>
+          <p>字幕字号、描边与停留时长有明确规范。爱豆传媒视频同时提供无障碍字幕版本，方便在安静环境下观看。</p>
+        </article>
+        <article class="card">
+          <h3>多端适配</h3>
+          <p>横竖屏版本同步输出，封面与标题保持一致。爱豆传媒视频在发布前完成手机、平板与桌面端的实际观看测试。</p>
+        </article>
+      </div>
+      <div class="quote" style="margin-top:2rem">
+        <p><strong>爱豆传媒视频制作理念：</strong>好的短片不是把所有技巧都用上，而是让观众忘记技巧的存在。我们愿意为一次真实的停顿多等三秒，也愿意为一句准确的话重录十遍。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">常见问题</div>
+        <h2>关于爱豆传媒视频的问与答</h2>
+        <p>以下问题来自观众与创作者的常见咨询，点击标题即可展开查看。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>爱豆传媒视频的内容主要覆盖哪些方向？</summary>
+          <div class="ans">目前分为人物纪录、城市观察、音乐短片三大方向，并会不定期推出专题企划。爱豆传媒视频更关注真实、具体的人和事，不追求单纯的流量题材。</div>
+        </details>
+        <details>
+          <summary>观看爱豆传媒视频的作品需要付费吗？</summary>
+          <div class="ans">大部分公开栏目可直接观看，部分深度纪录长片会提供会员专享的高码率版本。爱豆传媒视频承诺基础观看体验不插入强制中断式广告。</div>
+        </details>
+        <details>
+          <summary>如何向爱豆传媒视频投稿？</summary>
+          <div class="ans">可通过页面下方的「投稿入口」提交作品链接与简介。爱豆传媒视频的内容团队会在十个工作日内完成初筛，并在回复中说明是否进入复评。</div>
+        </details>
+        <details>
+          <summary>签约创作者能获得哪些支持？</summary>
+          <div class="ans">包括年度拍摄基金、设备借用、后期调色与混音支持，以及季度选题共创。爱豆传媒视频会与创作者共同制定内容节奏，避免过度消耗。</div>
+        </details>
+        <details>
+          <summary>发现内容存在版权或信息问题怎么办？</summary>
+          <div class="ans">可通过版权响应通道提交材料，爱豆传媒视频会在核验后及时处理。我们重视每一次反馈，并把处理结果同步给反馈人。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt-bg" id="join">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <div class="eyebrow">加入爱豆传媒视频</div>
+          <h2>订阅内容简报，第一时间看到新片</h2>
+          <p>每月两期，内容包括新片上架提醒、创作者手记与幕后拍摄笔记。我们不会频繁打扰，也不会把你的邮箱用于其他用途。</p>
+          <form class="form-row" id="subForm">
+            <label for="mail" class="skip">邮箱地址</label>
+            <input id="mail" type="email" placeholder="你的邮箱地址" required>
+            <button class="btn btn-primary" type="submit">订阅简报</button>
+          </form>
+          <p class="form-msg" id="subMsg" role="status"></p>
+        </div>
+        <div>
+          <h3 style="color:var(--brand)">其他入口</h3>
+          <p style="font-size:.92rem">想投稿、想合作，或者只是想聊聊你看完某条短片的感受，都可以从这里开始。</p>
+          <div style="display:flex;flex-wrap:wrap;gap:.6rem">
+            <button class="btn btn-primary" id="openSubmit">投稿入口</button>
+            <button class="btn btn-ghost" id="copyLink" style="border-color:var(--brand-2);color:var(--brand)" type="button">复制页面链接</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="logo" href="#top" style="color:#fff">
+          <span class="dot" aria-hidden="true">爱豆</span>
+          爱豆传媒视频
+        </a>
+        <p>爱豆传媒视频，专注原创短视频与高清影像内容的制作与出品。让每一段认真的表达，都能被完整看见。</p>
+        <div class="link-btns">
+          <button type="button" id="shareBtn">分享页面</button>
+          <button type="button" id="likeSite">♡ 喜欢本站</button>
+        </div>
+      </div>
+      <div>
+        <h3>栏目导航</h3>
+        <a href="#intro">品牌介绍</a>
+        <a href="#works">精选作品</a>
+        <a href="#makers">创作者生态</a>
+        <a href="#quality">画质标准</a>
+      </div>
+      <div>
+        <h3>支持与说明</h3>
+        <a href="#faq">常见问题</a>
+        <a href="#join">订阅简报</a>
+        <a href="#join">投稿与合作</a>
+        <a href="#top">回到页面顶部</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 爱豆传媒视频 · 保留所有权利</span>
+      <span>内容为品牌展示用途，页面信息以实际发布为准</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+<div id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <h3 id="modalTitle">投稿入口</h3>
+    <p>请将作品链接、时长与一句话简介发送至 content@idolmedia-video.example.com，爱豆传媒视频内容团队会在十个工作日内回复初筛结果。</p>
+    <button class="btn btn-primary" id="closeModal" type="button">我知道了</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "爱豆传媒视频",
+  "alternateName": "爱豆传媒视频官方站",
+  "url": "https://www.idolmedia-video.example.com/",
+  "description": "爱豆传媒视频专注原创短视频与高清影像内容的制作与出品，覆盖人物纪录、城市观察与音乐短片三大方向。",
+  "foundingDate": "2017",
+  "sameAs": []
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "爱豆传媒视频",
+  "url": "https://www.idolmedia-video.example.com/",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.idolmedia-video.example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var navList = document.getElementById('navList');
+  burger.addEventListener('click', function(){
+    var open = navList.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navList.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navList.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('on');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('on'); }, 2200);
+  }
+
+  /* 点赞数字变化 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var n = parseInt(span.textContent, 10) || 0;
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        span.textContent = n - 1;
+        btn.firstChild.nodeValue = '♡ ';
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        span.textContent = n + 1;
+        btn.firstChild.nodeValue = '♥ ';
+        showToast('已点赞，感谢支持爱豆传媒视频');
+      }
+    });
+  });
+
+  /* 标签筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var shows = document.querySelectorAll('#showGrid .show');
+  var noResult = document.getElementById('noResult');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      var cat = chip.getAttribute('data-cat');
+      var visible = 0;
+      shows.forEach(function(card){
+        var match = (cat === '全部') || (card.getAttribute('data-cat') === cat);
+        card.style.display = match ? '' : 'none';
+        if(match) visible++;
+      });
+      noResult.classList.toggle('on', visible === 0);
+    });
+  });
+
+  /* 搜索前端过滤与提示 */
+  var q = document.getElementById('q');
+  function doSearch(){
+    var kw = q.value.trim().toLowerCase();
+    if(!kw){
+      shows.forEach(function(c){ c.style.display = ''; });
+      noResult.classList.remove('on');
+      showToast('请输入关键词后再搜索');
+      return;
+    }
+    var visible = 0;
+    shows.forEach(function(card){
+      var text = card.textContent.toLowerCase();
+      var match = text.indexOf(kw) > -1;
+      card.style.display = match ? '' : 'none';
+      if(match) visible++;
+    });
+    chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+    if(visible === 0){
+      noResult.classList.add('on');
+      showToast('没有找到与「' + q.value.trim() + '」匹配的作品');
+      document.getElementById('works').scrollIntoView({behavior:'smooth'});
+    }else{
+      noResult.classList.remove('on');
+      showToast('已筛选出 ' + visible + ' 条相关内容');
+      document.getElementById('works').scrollIntoView({behavior:'smooth'});
+    }
+  }
+  document.getElementById('searchBtn').addEventListener('click', doSearch);
+  q.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+
+  /* 订阅表单反馈 */
+  var subForm = document.getElementById('subForm');
+  var subMsg = document.getElementById('subMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var mail = document.getElementById('mail');
+    if(!mail.value || mail.value.indexOf('@') === -1){
+      subMsg.style.color = '#b4453f';
+      subMsg.textContent = '请填写有效的邮箱地址。';
+      return;
+    }
+    subMsg.style.color = 'var(--ok)';
+    subMsg.textContent = '订阅成功，下一期爱豆传媒视频内容简报将发送至 ' + mail.value + '。';
+    mail.value = '';
+  });
+
+  /* 投稿弹窗 */
+  var modal = document.getElementById('modal');
+  document.getElementById('openSubmit').addEventListener('click', function(){
+    modal.classList.add('on');
+  });
+  document.getElementById('closeModal').addEventListener('click', function(){
+    modal.classList.remove('on');
+  });
+  modal.addEventListener('click', function(e){
+    if(e.target === modal) modal.classList.remove('on');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') modal.classList.remove('on');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = location.href;
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = url; ta.style.position='fixed'; ta.style.opacity='0';
+      document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); showToast('页面链接已复制'); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制');
+      }).catch(fallback);
+    }else{
+      fallback();
+    }
+  });
+
+  /* 分享提示 + 收藏状态切换 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var btn = this;
+    if(navigator.share){
+      navigator.share({ title:'爱豆传媒视频', text:'爱豆传媒视频官方品牌站', url: location.href })
+        .catch(function(){ showToast('可复制页面链接后分享给朋友'); });
+    }else{
+      showToast('可点击下方“复制页面链接”后分享给朋友');
+    }
+    btn.classList.add('done');
+    btn.textContent = '已分享';
+  });
+
+  var likeSite = document.getElementById('likeSite');
+  likeSite.addEventListener('click', function(){
+    var on = likeSite.classList.toggle('done');
+    likeSite.textContent = on ? '♥ 已收藏本站' : '♡ 喜欢本站';
+    showToast(on ? '已收藏爱豆传媒视频' : '已取消收藏');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('on', window.scrollY > 420);
+  }, { passive:true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
